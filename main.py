@@ -10,5 +10,5 @@ app = FastAPI()
 openai_client = OpenAI(api_key=api_key)
 
 @app.get("/status")
-def status:
+def status():
     return {"status":"Healthy"}
