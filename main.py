@@ -1,5 +1,5 @@
-from fastapi import fastapi
-from openai import openai
+from fastapi import FastAPI
+from openai import OpenAI
 from dotenv import load_dotenv
 import os
 
