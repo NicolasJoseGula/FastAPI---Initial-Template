@@ -12,7 +12,7 @@
 
 ## Quick Start
 ```
-git clone git@github.com:NicolasJoseGula/FastAPI---Initial-Template.git
+git clone git@github.com:Elp314d0/FastAPI---Initial-Template.git
 cd FastAPI---Initial-Template/
 python3 -m venv .venv
 source .venv/bin/activate
